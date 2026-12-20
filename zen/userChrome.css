@@ -7,3 +7,10 @@
   background: transparent !important;
   background-color: transparent !important;
 }
+
+/* Taskbar tab (ayrı uygulama penceresi): Zen bu pencerede #main-window kimliğini
+   "taskbartab-..." yaptığı için kendi şeffaflık kuralı işlemiyor; aynısını burada uygula. */
+:root[taskbartab]:not([popup-window]) {
+  background: transparent !important;
+  --zen-themed-toolbar-bg-transparent: transparent !important;
+}

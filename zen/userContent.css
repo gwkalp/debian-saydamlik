@@ -30,5 +30,24 @@
     --ytmusic-nav-bar: transparent !important;
     --ytmusic-player-bar-background: transparent !important;
     --ytmusic-brand-background-solid: transparent !important;
+    --ytmusic-detail-header: transparent !important;
+  }
+}
+
+/* YouTube Music: koyu kalan yerler ve çalma çubuğu */
+@-moz-document domain("music.youtube.com") {
+  /* Albüm/sanatçı sayfası ve kartların arkasındaki büyük bulanık kapak resmi */
+  .immersive-background ytmusic-fullbleed-thumbnail-renderer {
+    display: none !important;
+  }
+  /* Siyaha giden gradient'ler */
+  .immersive-background.ytmusic-card-shelf-renderer::before,
+  .background-gradient,
+  .gradient-container {
+    background-image: none !important;
+  }
+  /* Alttaki çalma çubuğu: az saydam (0.85 opak) */
+  #player-bar-background.ytmusic-app-layout {
+    background: rgba(15, 15, 15, 0.85) !important;
   }
 }
