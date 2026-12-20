@@ -51,3 +51,11 @@
     background: rgba(15, 15, 15, 0.85) !important;
   }
 }
+
+/* Trello: pano arka plan görseli/gradyanı tüm sayfayı kaplayıp saydamlığı örtüyor */
+@-moz-document domain("trello.com") {
+  #trello-board-root, #surface, #content, .board-wrapper, .board-main-content,
+  [data-testid="board-canvas"], [class*="board-background"], [class*="body-board-background"] {
+    background-image: none !important;
+  }
+}
