@@ -74,6 +74,21 @@ zen_kur() {
     yesil "Zen profili ayarlandı: $p"
   done <<< "$profiller"
 
+  # Dark Reader: koyu yazıları açık renge çevirir (saydam arka planlarda okunurluk).
+  # Zen kurulum klasöründeki distribution/policies.json ile otomatik kurulur.
+  local kurulum
+  for kurulum in "$HOME/.tarball-installations/zen" /opt/zen /usr/lib/zen; do
+    [[ -x "$kurulum/zen" ]] || continue
+    if [[ -w "$kurulum" ]]; then
+      mkdir -p "$kurulum/distribution"
+      kopyala "$DIR/zen/policies.json" "$kurulum/distribution/policies.json"
+    else
+      sudo mkdir -p "$kurulum/distribution"
+      sudo cp "$DIR/zen/policies.json" "$kurulum/distribution/policies.json"
+    fi
+    yesil "Dark Reader politikası kuruldu: $kurulum/distribution/policies.json"
+  done
+
   sari "Elle yapılacak: Zen'de çalışma alanı rengini seçtiğin yerdeki saydamlık (opacity) kaydırıcısını ~0.68'e çek."
 }
 
