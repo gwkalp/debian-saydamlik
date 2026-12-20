@@ -1,0 +1,22 @@
+/* Tüm sitelerde saydam arka plan.
+   Her öğenin arka plan RENGİ saydam yapılır; resimler/videolar etkilenmez.
+   Açılır menü, pencere ve form alanları okunabilirlik için düz kalır.
+   Eski sürüm: userContent.css.youtube-yedek */
+@-moz-document regexp("^(https?|about|moz-extension|file):.*") {
+  :root, body,
+  *:not(dialog, [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"],
+        [role="tooltip"], [aria-modal="true"], tp-yt-iron-dropdown, ytd-popup-container *,
+        input, textarea, select, option),
+  *::before, *::after {
+    background-color: transparent !important;
+  }
+
+  /* YouTube arka planı değişkenlerle de çiziyor */
+  * {
+    --yt-spec-base-background: transparent !important;
+    --yt-spec-general-background-a: transparent !important;
+    --yt-spec-general-background-b: transparent !important;
+    --yt-spec-general-background-c: transparent !important;
+    --yt-frosted-glass-desktop: transparent !important;
+  }
+}

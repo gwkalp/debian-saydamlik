@@ -1,0 +1,40 @@
+# kitty.conf'tan taşındı (sıcak tonlu tema)
+
+# --- Görünüm ---
+font-family = DejaVu Sans Mono
+font-size = 12.5
+background-opacity = 0.85
+window-padding-x = 14
+window-padding-y = 14
+window-theme = ghostty
+
+# --- Renkler ---
+background = #241A16
+foreground = #E8D5C3
+selection-background = #654331
+selection-foreground = #FFF0DF
+cursor-color = #F5A45D
+cursor-text = #241A16
+cursor-style = bar
+cursor-style-blink = true
+
+palette = 0=#241A16
+palette = 1=#E67E65
+palette = 2=#A9B879
+palette = 3=#F5B66B
+palette = 4=#91A9BC
+palette = 5=#C9A0B5
+palette = 6=#87B5A8
+palette = 7=#E8D5C3
+palette = 8=#78655B
+palette = 9=#FF9879
+palette = 10=#C2D18D
+palette = 11=#FFD08A
+palette = 12=#A9C4DB
+palette = 13=#DEB4CC
+palette = 14=#A5D0C1
+palette = 15=#FFF0DF
+
+# --- Davranış ---
+mouse-scroll-multiplier = 3
+keybind = ctrl+shift+f5=reload_config

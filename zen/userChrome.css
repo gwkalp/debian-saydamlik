@@ -1,0 +1,9 @@
+/* Sayfa alanının arkasını saydam yap (pencere şeffaflığı içeriğe de geçsin) */
+#tabbrowser-tabpanels,
+#tabbrowser-tabpanels browser,
+.browserContainer,
+.browserStack,
+.browserSidebarContainer {
+  background: transparent !important;
+  background-color: transparent !important;
+}

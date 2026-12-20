@@ -1,0 +1,25 @@
+/* Nautilus (Dosyalar) saydamlık.
+   Pencere zemini yarı saydam, iç katmanlar saydam. __OPACITY__ kurulumda değiştirilir. */
+window.nautilus-window {
+  background-color: rgba(30, 30, 30, __OPACITY__);
+}
+window.nautilus-window toolbarview,
+window.nautilus-window headerbar,
+window.nautilus-window .top-bar,
+window.nautilus-window .bottom-bar,
+window.nautilus-window .sidebar-pane,
+window.nautilus-window .content-pane,
+window.nautilus-window .navigation-sidebar,
+window.nautilus-window scrolledwindow,
+window.nautilus-window viewport,
+window.nautilus-window .view,
+window.nautilus-window gridview,
+window.nautilus-window columnview,
+window.nautilus-window listview,
+window.nautilus-window .nautilus-grid-view,
+window.nautilus-window .nautilus-list-view,
+window.nautilus-window statuspage {
+  background-color: transparent;
+  background-image: none;
+  box-shadow: none;
+}
