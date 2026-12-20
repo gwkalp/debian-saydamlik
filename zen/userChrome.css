@@ -14,3 +14,13 @@
   background: transparent !important;
   --zen-themed-toolbar-bg-transparent: transparent !important;
 }
+
+/* Taskbar tab'da Zen teması başlatılmıyor, arka plan katmanı opak #1b1b1b kalıyor
+   ve pencere compositor'a tamamen opak bildiriliyor. Ana penceredeki saydam
+   koyu rengi elle ver. */
+:root[taskbartab] .zen-browser-generic-background::after {
+  background: rgba(16, 16, 16, 0.79) !important;
+}
+:root[taskbartab] .zen-browser-generic-background::before {
+  background: transparent !important;
+}
