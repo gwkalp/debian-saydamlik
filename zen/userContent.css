@@ -6,6 +6,7 @@
   :root, body,
   *:not(dialog, [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"],
         [role="tooltip"], [aria-modal="true"], tp-yt-iron-dropdown, ytd-popup-container *,
+        ytmusic-popup-container *, ytmusic-menu-popup-renderer, tp-yt-paper-dialog,
         input, textarea, select, option),
   *::before, *::after {
     background-color: transparent !important;
@@ -18,5 +19,16 @@
     --yt-spec-general-background-b: transparent !important;
     --yt-spec-general-background-c: transparent !important;
     --yt-frosted-glass-desktop: transparent !important;
+  }
+
+  /* YouTube Music: arka plan değişkenleri (gradient'ler de bunları kullanıyor) */
+  * {
+    --ytmusic-background: transparent !important;
+    --ytmusic-general-background-a: transparent !important;
+    --ytmusic-general-background-c: transparent !important;
+    --ytmusic-player-page-background: transparent !important;
+    --ytmusic-nav-bar: transparent !important;
+    --ytmusic-player-bar-background: transparent !important;
+    --ytmusic-brand-background-solid: transparent !important;
   }
 }
